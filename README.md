@@ -1,6 +1,6 @@
 # 01◢◤ nighth@me ◥◣01
 
-## Projet public à découvrir
+## Projects
 
 ### [RedStar Themes](https://github.com/01Nightmare/RedStar)
 
